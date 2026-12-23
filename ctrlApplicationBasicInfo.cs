@@ -1,6 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using DVLD.Classes;
+﻿using DVLD.Classes;
 using DVLD_Buisness;
 using System;
 using System.Collections.Generic;
@@ -11,11 +9,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+
 namespace Project_DVLD
 {
     public partial class ctrlApplicationBasicInfo : UserControl
     {
-
         private clsApplication _Application;
 
         private int _ApplicationID = -1;
@@ -25,12 +23,11 @@ namespace Project_DVLD
             get { return _ApplicationID; }
         }
 
-
-
         public ctrlApplicationBasicInfo()
         {
             InitializeComponent();
         }
+
 
         public void LoadApplicationInfo(int ApplicationID)
         {
@@ -72,7 +69,7 @@ namespace Project_DVLD
 
         }
 
-        private void linkLabel2_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        private void linkLabel1_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
             frmPersonDetails frm = new frmPersonDetails(_Application.ApplicantPersonID);
             frm.ShowDialog();
@@ -80,6 +77,9 @@ namespace Project_DVLD
             //Refresh
             LoadApplicationInfo(_ApplicationID);
 
+
         }
+
+
     }
 }

@@ -12,13 +12,21 @@ namespace Project_DVLD
 {
     public partial class frmLocalDrivingLicenseApplicationInfo : Form
     {
+        private int _ApplicationID = -1;
 
-        private int _ApplicationID;
-        public frmLocalDrivingLicenseApplicationInfo(int applicationID)
+        public frmLocalDrivingLicenseApplicationInfo()
         {
             InitializeComponent();
-            _ApplicationID = applicationID;
+
         }
+
+        public frmLocalDrivingLicenseApplicationInfo(int ApplicationID)
+        {
+            InitializeComponent();
+            _ApplicationID = ApplicationID;
+        }
+
+
 
         private void btnClose_Click(object sender, EventArgs e)
         {
@@ -27,7 +35,7 @@ namespace Project_DVLD
 
         private void frmLocalDrivingLicenseApplicationInfo_Load(object sender, EventArgs e)
         {
-            ctrlDrivingLicenseApplicationInfo1.LoadApplicationInfoByApplicationID(_ApplicationID);
+            ctrlDrivingLicenseApplicationInfo1.LoadApplicationInfoByLocalDrivingAppID(_ApplicationID);
         }
     }
 }

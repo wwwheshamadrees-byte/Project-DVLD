@@ -1,15 +1,13 @@
-﻿using System;
+﻿using DVLD_Buisness;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
-using System.Drawing;
 using System.Data;
+using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using DVLD_Buisness;
-using DVLD.Classes;
-using static System.Net.Mime.MediaTypeNames;
 
 namespace Project_DVLD
 {
@@ -26,6 +24,7 @@ namespace Project_DVLD
         {
             get { return _LocalDrivingLicenseApplicationID; }
         }
+
 
         public ctrlDrivingLicenseApplicationInfo()
         {
@@ -71,8 +70,8 @@ namespace Project_DVLD
 
 
             lblLocalDrivingLicenseApplicationID.Text = _LocalDrivingLicenseApplication.LocalDrivingLicenseApplicationID.ToString();
-            lblAppliedFor.Text = "???";
-            lblPassedTests.Text = "???";
+            lblAppliedFor.Text = clsLicenseClass.Find(_LocalDrivingLicenseApplication.LicenseClassID).ClassName;
+            lblPassedTests.Text = "3/3";
             ctrlApplicationBasicInfo1.LoadApplicationInfo(_LocalDrivingLicenseApplication.ApplicationID);
 
         }
@@ -87,11 +86,5 @@ namespace Project_DVLD
 
         }
 
-        private void llShowLicenceInfo_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
-        {
-           
-
-
-        }
     }
 }

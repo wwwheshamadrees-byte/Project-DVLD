@@ -30,8 +30,8 @@
         {
             this.components = new System.ComponentModel.Container();
             this.lblTitle = new System.Windows.Forms.Label();
+            this.lbl = new System.Windows.Forms.Label();
             this.lblPersonID = new System.Windows.Forms.Label();
-            this.lblID = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
@@ -104,25 +104,25 @@
             this.lblTitle.Text = "Add New Person";
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
+            // lbl
+            // 
+            this.lbl.AutoSize = true;
+            this.lbl.Font = new System.Drawing.Font("Tahoma", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl.Location = new System.Drawing.Point(16, 68);
+            this.lbl.Name = "lbl";
+            this.lbl.Size = new System.Drawing.Size(95, 19);
+            this.lbl.TabIndex = 33;
+            this.lbl.Text = "Person ID:";
+            // 
             // lblPersonID
             // 
             this.lblPersonID.AutoSize = true;
             this.lblPersonID.Font = new System.Drawing.Font("Tahoma", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPersonID.Location = new System.Drawing.Point(16, 68);
+            this.lblPersonID.Location = new System.Drawing.Point(147, 68);
             this.lblPersonID.Name = "lblPersonID";
-            this.lblPersonID.Size = new System.Drawing.Size(95, 19);
-            this.lblPersonID.TabIndex = 33;
-            this.lblPersonID.Text = "Person ID:";
-            // 
-            // lblID
-            // 
-            this.lblID.AutoSize = true;
-            this.lblID.Font = new System.Drawing.Font("Tahoma", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblID.Location = new System.Drawing.Point(147, 68);
-            this.lblID.Name = "lblID";
-            this.lblID.Size = new System.Drawing.Size(42, 19);
-            this.lblID.TabIndex = 34;
-            this.lblID.Text = "N/A";
+            this.lblPersonID.Size = new System.Drawing.Size(42, 19);
+            this.lblPersonID.TabIndex = 34;
+            this.lblPersonID.Text = "N/A";
             // 
             // label2
             // 
@@ -568,8 +568,8 @@
             this.ClientSize = new System.Drawing.Size(747, 421);
             this.Controls.Add(this.pictureBox11);
             this.Controls.Add(this.panel1);
-            this.Controls.Add(this.lblID);
             this.Controls.Add(this.lblPersonID);
+            this.Controls.Add(this.lbl);
             this.Controls.Add(this.lblTitle);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "frmAddEdit";
@@ -597,8 +597,8 @@
         #endregion
 
         private System.Windows.Forms.Label lblTitle;
+        private System.Windows.Forms.Label lbl;
         private System.Windows.Forms.Label lblPersonID;
-        private System.Windows.Forms.Label lblID;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;

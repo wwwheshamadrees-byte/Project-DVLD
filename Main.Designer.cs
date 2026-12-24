@@ -89,7 +89,7 @@
             this.applicationsToolStripMenuItem.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.applicationsToolStripMenuItem.Image = global::Project_DVLD.Properties.Resources.Applications_64;
             this.applicationsToolStripMenuItem.Name = "applicationsToolStripMenuItem";
-            this.applicationsToolStripMenuItem.Size = new System.Drawing.Size(122, 40);
+            this.applicationsToolStripMenuItem.Size = new System.Drawing.Size(180, 40);
             this.applicationsToolStripMenuItem.Text = "Applications";
             // 
             // drivingLicensesServicesToolStripMenuItem
@@ -112,49 +112,50 @@
             this.intenationalLicenseToolStripMenuItem});
             this.newDrivingLicensesToolStripMenuItem.Image = global::Project_DVLD.Properties.Resources.New_Driving_License_32;
             this.newDrivingLicensesToolStripMenuItem.Name = "newDrivingLicensesToolStripMenuItem";
-            this.newDrivingLicensesToolStripMenuItem.Size = new System.Drawing.Size(492, 30);
+            this.newDrivingLicensesToolStripMenuItem.Size = new System.Drawing.Size(508, 38);
             this.newDrivingLicensesToolStripMenuItem.Text = "New Driving Licenses";
             // 
             // localLicToolStripMenuItem
             // 
             this.localLicToolStripMenuItem.Image = global::Project_DVLD.Properties.Resources.Local_32;
             this.localLicToolStripMenuItem.Name = "localLicToolStripMenuItem";
-            this.localLicToolStripMenuItem.Size = new System.Drawing.Size(276, 30);
+            this.localLicToolStripMenuItem.Size = new System.Drawing.Size(292, 38);
             this.localLicToolStripMenuItem.Text = "Local License";
+            this.localLicToolStripMenuItem.Click += new System.EventHandler(this.localLicToolStripMenuItem_Click);
             // 
             // intenationalLicenseToolStripMenuItem
             // 
             this.intenationalLicenseToolStripMenuItem.Image = global::Project_DVLD.Properties.Resources.International_32;
             this.intenationalLicenseToolStripMenuItem.Name = "intenationalLicenseToolStripMenuItem";
-            this.intenationalLicenseToolStripMenuItem.Size = new System.Drawing.Size(276, 30);
+            this.intenationalLicenseToolStripMenuItem.Size = new System.Drawing.Size(292, 38);
             this.intenationalLicenseToolStripMenuItem.Text = "Intenational License";
             // 
             // renewDrivingLicensesToolStripMenuItem
             // 
             this.renewDrivingLicensesToolStripMenuItem.Image = global::Project_DVLD.Properties.Resources.Renew_Driving_License_32;
             this.renewDrivingLicensesToolStripMenuItem.Name = "renewDrivingLicensesToolStripMenuItem";
-            this.renewDrivingLicensesToolStripMenuItem.Size = new System.Drawing.Size(492, 30);
+            this.renewDrivingLicensesToolStripMenuItem.Size = new System.Drawing.Size(508, 38);
             this.renewDrivingLicensesToolStripMenuItem.Text = "Renew Driving Licenses";
             // 
             // replacementForLostOrDamagedLicenseToolStripMenuItem
             // 
             this.replacementForLostOrDamagedLicenseToolStripMenuItem.Image = global::Project_DVLD.Properties.Resources.New_Driving_License_321;
             this.replacementForLostOrDamagedLicenseToolStripMenuItem.Name = "replacementForLostOrDamagedLicenseToolStripMenuItem";
-            this.replacementForLostOrDamagedLicenseToolStripMenuItem.Size = new System.Drawing.Size(492, 30);
+            this.replacementForLostOrDamagedLicenseToolStripMenuItem.Size = new System.Drawing.Size(508, 38);
             this.replacementForLostOrDamagedLicenseToolStripMenuItem.Text = "Replacement for Lost or Damaged License";
             // 
             // releaseDetaindDrivingLicToolStripMenuItem
             // 
             this.releaseDetaindDrivingLicToolStripMenuItem.Image = global::Project_DVLD.Properties.Resources.Detained_Driving_License_32;
             this.releaseDetaindDrivingLicToolStripMenuItem.Name = "releaseDetaindDrivingLicToolStripMenuItem";
-            this.releaseDetaindDrivingLicToolStripMenuItem.Size = new System.Drawing.Size(492, 30);
+            this.releaseDetaindDrivingLicToolStripMenuItem.Size = new System.Drawing.Size(508, 38);
             this.releaseDetaindDrivingLicToolStripMenuItem.Text = "Release Detaind Driving License";
             // 
             // retakeTestToolStripMenuItem
             // 
             this.retakeTestToolStripMenuItem.Image = global::Project_DVLD.Properties.Resources.Retake_Test_32;
             this.retakeTestToolStripMenuItem.Name = "retakeTestToolStripMenuItem";
-            this.retakeTestToolStripMenuItem.Size = new System.Drawing.Size(492, 30);
+            this.retakeTestToolStripMenuItem.Size = new System.Drawing.Size(508, 38);
             this.retakeTestToolStripMenuItem.Text = "Retake Test";
             // 
             // manageApplicationsToolStripMenuItem

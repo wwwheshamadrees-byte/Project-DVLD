@@ -32,6 +32,7 @@
             this.tcUserInfo = new System.Windows.Forms.TabControl();
             this.hm = new System.Windows.Forms.TabPage();
             this.btnPersonInfoNext = new System.Windows.Forms.Button();
+            this.ctrlPersonCardWithFilter1 = new Project_DVLD.ctrlPersonCardWithFilter();
             this.tpLoginInfo = new System.Windows.Forms.TabPage();
             this.txtConfirmPassword = new System.Windows.Forms.TextBox();
             this.label4 = new System.Windows.Forms.Label();
@@ -50,7 +51,6 @@
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
             this.btnSave = new System.Windows.Forms.Button();
             this.btnClose = new System.Windows.Forms.Button();
-            this.ctrlPersonCardWithFilter1 = new Project_DVLD.ctrlPersonCardWithFilter();
             this.tcUserInfo.SuspendLayout();
             this.hm.SuspendLayout();
             this.tpLoginInfo.SuspendLayout();
@@ -85,7 +85,6 @@
             // 
             // btnPersonInfoNext
             // 
-            this.btnPersonInfoNext.DialogResult = System.Windows.Forms.DialogResult.Cancel;
             this.btnPersonInfoNext.Image = global::Project_DVLD.Properties.Resources.Next_32;
             this.btnPersonInfoNext.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnPersonInfoNext.Location = new System.Drawing.Point(570, 354);
@@ -95,6 +94,16 @@
             this.btnPersonInfoNext.Text = "Next";
             this.btnPersonInfoNext.UseVisualStyleBackColor = true;
             this.btnPersonInfoNext.Click += new System.EventHandler(this.btnPersonInfoNext_Click);
+            // 
+            // ctrlPersonCardWithFilter1
+            // 
+            this.ctrlPersonCardWithFilter1.FilterEnabled = true;
+            this.ctrlPersonCardWithFilter1.Location = new System.Drawing.Point(12, 4);
+            this.ctrlPersonCardWithFilter1.Margin = new System.Windows.Forms.Padding(4);
+            this.ctrlPersonCardWithFilter1.Name = "ctrlPersonCardWithFilter1";
+            this.ctrlPersonCardWithFilter1.ShowAddPerson = true;
+            this.ctrlPersonCardWithFilter1.Size = new System.Drawing.Size(639, 343);
+            this.ctrlPersonCardWithFilter1.TabIndex = 61;
             // 
             // tpLoginInfo
             // 
@@ -296,16 +305,6 @@
             this.btnClose.TabIndex = 59;
             this.btnClose.Text = "Close";
             this.btnClose.UseVisualStyleBackColor = true;
-            // 
-            // ctrlPersonCardWithFilter1
-            // 
-            this.ctrlPersonCardWithFilter1.FilterEnabled = true;
-            this.ctrlPersonCardWithFilter1.Location = new System.Drawing.Point(12, 4);
-            this.ctrlPersonCardWithFilter1.Margin = new System.Windows.Forms.Padding(4);
-            this.ctrlPersonCardWithFilter1.Name = "ctrlPersonCardWithFilter1";
-            this.ctrlPersonCardWithFilter1.ShowAddPerson = true;
-            this.ctrlPersonCardWithFilter1.Size = new System.Drawing.Size(639, 343);
-            this.ctrlPersonCardWithFilter1.TabIndex = 61;
             // 
             // frmAddEditUser
             // 

@@ -10,13 +10,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using static System.Net.Mime.MediaTypeNames;
 
 namespace Project_DVLD
 {
     public partial class frmAddUpdateLocalDrivingLicesnseApplication : Form
     {
-
         public enum enMode { AddNew = 0, Update = 1 };
 
         private enMode _Mode;
@@ -24,13 +22,11 @@ namespace Project_DVLD
         private int _SelectedPersonID = -1;
         clsLocalDrivingLicenseApplication _LocalDrivingLicenseApplication;
 
-
         public frmAddUpdateLocalDrivingLicesnseApplication()
         {
             InitializeComponent();
             _Mode = enMode.AddNew;
         }
-
         public frmAddUpdateLocalDrivingLicesnseApplication(int LocalDrivingLicenseApplicationID)
         {
             InitializeComponent();
@@ -39,8 +35,6 @@ namespace Project_DVLD
             _LocalDrivingLicenseApplicationID = LocalDrivingLicenseApplicationID;
 
         }
-
-
         private void _FillLicenseClassesInComoboBox()
         {
             DataTable dtLicenseClasses = clsLicenseClass.GetAllLicenseClasses();
@@ -53,7 +47,7 @@ namespace Project_DVLD
 
         private void _ResetDefualtValues()
         {
-            //this will initialize the reset the defaule values
+          
             _FillLicenseClassesInComoboBox();
 
 
@@ -109,7 +103,7 @@ namespace Project_DVLD
 
         private void DataBackEvent(object sender, int PersonID)
         {
-            // Handle the data received
+           
             _SelectedPersonID = PersonID;
             ctrlPersonCardWithFilter1.LoadPersonInfo(PersonID);
 
@@ -139,7 +133,6 @@ namespace Project_DVLD
             }
 
 
-     
             if (ctrlPersonCardWithFilter1.PersonID != -1)
             {
 
@@ -181,6 +174,7 @@ namespace Project_DVLD
             }
 
 
+            //check if user already have issued license of the same driving  class.
             //if (clsLicense.IsLicenseExistByPersonID(ctrlPersonCardWithFilter1.PersonID, LicenseClassID))
             //{
 
@@ -201,7 +195,7 @@ namespace Project_DVLD
             if (_LocalDrivingLicenseApplication.Save())
             {
                 lblLocalDrivingLicebseApplicationID.Text = _LocalDrivingLicenseApplication.LocalDrivingLicenseApplicationID.ToString();
-               
+                //change form mode to update.
                 _Mode = enMode.Update;
                 lblTitle.Text = "Update Local Driving License Application";
 
@@ -211,11 +205,15 @@ namespace Project_DVLD
             else
                 MessageBox.Show("Error: Data Is not Saved Successfully.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
+
+
+
         }
 
         private void ctrlPersonCardWithFilter1_OnPersonSelected(int obj)
         {
             _SelectedPersonID = obj;
+
         }
 
         private void frmAddUpdateLocalDrivingLicesnseApplication_Activated(object sender, EventArgs e)

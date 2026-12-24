@@ -77,5 +77,11 @@ namespace Project_DVLD
             frmListTestType frm = new frmListTestType();
             frm.ShowDialog();
         }
+
+        private void localLicToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmAddUpdateLocalDrivingLicesnseApplication frm = new frmAddUpdateLocalDrivingLicesnseApplication();
+            frm.ShowDialog();
+        }
     }
 }
